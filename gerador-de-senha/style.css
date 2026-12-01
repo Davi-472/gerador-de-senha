@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.caixa {
+    border: 1px solid black;
+    padding: 20px 30px;
+    width: 500px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.linha {
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+#tamanho {
+    width: 60px;
+}
+
+#senha {
+    width: 180px;
+}
+
+button {
+    padding: 6px 10px;
+    cursor: pointer;
+    border: 1px solid #888;
+    border-radius: 3px;
+    background-color: #eee;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+#mensagem {
+    margin-top: 10px;
+    color: white;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+.erro {
+    background-color: #ef4444;
+    padding: 12px;
+}
+
+.sucesso {
+    background-color: #22c55e;
+    padding: 12px;
+}
